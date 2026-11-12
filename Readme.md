@@ -14,8 +14,8 @@ coding! A nice project to learn [Odin]!!!
 - **Status**
   - We have implemented instruction to display the IBM-logo
   - We only have a step mode and a reset:
-    - press '<SPACE>' to execute a step
-    - press 'R' to reset the state (useful for hot reload)
+    - press `<SPACE>` to execute a step
+    - press `R` to reset the state (useful for hot reload)
 
 <img src="screenshots/ibm-logo.png" alt="CHIP-8 Emulator: IBM logo" />
 
